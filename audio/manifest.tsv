@@ -142,6 +142,15 @@ aan_q5_fix	aan:quiz		umbrella بتبدأ بحرف u، متحرك. يبقى an um
 aan_q6	aan:quiz		Which one is an elephant? دوس على الصورة اللي هي an elephant. فين الفيل؟	quiz question 6
 aan_q6_right	aan:quiz		an elephant! فيل كبير زيك يا بطل.	after correct answer (plays after a cheer line)
 aan_q6_fix	aan:quiz		الفيل هو elephant. دوس على الفيل.	hint after 2 wrong taps, gentle
+aan_q7	aan:quiz		Is it a, or an? التفاحة دي، apple. نقول a ولا an؟	quiz question 7
+aan_q7_right	aan:quiz		an apple! apple بتبدأ بحرف متحرك، يبقى an.	after correct answer (plays after a cheer line)
+aan_q7_fix	aan:quiz		apple بتبدأ بـ a، وحرف a متحرك. يبقى an apple.	hint after 2 wrong taps, gentle
+aan_q8	aan:quiz		Is it a, or an? السمكة دي، fish. نقول a ولا an؟	quiz question 8
+aan_q8_right	aan:quiz		a fish! fish بتبدأ بحرف ساكن، f.	after correct answer (plays after a cheer line)
+aan_q8_fix	aan:quiz		fish بتبدأ بحرف ساكن. يبقى a fish.	hint after 2 wrong taps, gentle
+aan_q9	aan:quiz		Which one is a car? دوس على الصورة اللي هي a car. فين العربية؟	quiz question 9
+aan_q9_right	aan:quiz		a car! عربيتك يا بطل.	after correct answer (plays after a cheer line)
+aan_q9_fix	aan:quiz		العربية هي car. دوس على العربية.	hint after 2 wrong taps, gentle
 num_s01	num:lesson	Y	أهلاً يا مالك! أنا شلبي! النهارده هنتعلم نعد بالإنجليزي، من واحد لحد عشرة. جاهز نعد معايا يا وحش؟	lesson step 1 | on screen: one · two · three
 num_s02	num:lesson		شوف! تفاحة واحدة. one. الرقم 1. قول معايا: one!	repeat-after-me line, English words slow and clear | on screen: one  (1)
 num_s03	num:lesson		شوف! قطتين. two. الرقم 2. قول معايا: two!	repeat-after-me line, English words slow and clear | on screen: two  (2)
@@ -172,6 +181,15 @@ num_q5_fix	num:quiz		عد الورود كلها: لحد ten.	hint after 2 wrong 
 num_q6	num:quiz		Which one is four? دوس على الصورة اللي فيها four. أربعة!	quiz question 6
 num_q6_right	num:quiz		four! أربع تفاحات.	after correct answer (plays after a cheer line)
 num_q6_fix	num:quiz		four يعني أربعة. عد التفاح: one، two، three، four.	hint after 2 wrong taps, gentle
+num_q7	num:quiz		How many? عد السمك معايا. كام سمكة؟	quiz question 7
+num_q7_right	num:quiz		four! أربع سمكات. شاطر!	after correct answer (plays after a cheer line)
+num_q7_fix	num:quiz		عد واحدة واحدة: one، two، three، four. يبقى four.	hint after 2 wrong taps, gentle
+num_q8	num:quiz		How many? عد الورد. كام وردة؟	quiz question 8
+num_q8_right	num:quiz		nine! تسع ورود. عظمة!	after correct answer (plays after a cheer line)
+num_q8_fix	num:quiz		عد: one، two، لحد nine. يبقى nine.	hint after 2 wrong taps, gentle
+num_q9	num:quiz		Which one is three? دوس على اللي فيه three بالونات.	quiz question 9
+num_q9_right	num:quiz		three! تلات بالونات.	after correct answer (plays after a cheer line)
+num_q9_fix	num:quiz		three يعني تلاتة. دوس على التلات بالونات.	hint after 2 wrong taps, gentle
 plu_s01	plu:lesson	Y	أهلاً يا مالك! النهارده هنعرف الفرق بين واحد، وكتير. لما يبقى واحد، نقول مفرد. ولما يبقى كتير، نقول جمع. يلا بينا!	lesson step 1 | on screen: one  →  many
 plu_s02	plu:lesson		شوف! قطة واحدة بس. a cat. ده مفرد. قول معايا: a cat!	repeat-after-me line, English words slow and clear | on screen: a cat
 plu_s03	plu:lesson		وهنا قطط كتير! cats. زودنا حرف s في الآخر، وبقت جمع. قول معايا: cats!	repeat-after-me line, English words slow and clear | on screen: cats
@@ -198,6 +216,15 @@ plu_q5_fix	plu:quiz		أتوبيس واحد، يبقى مفرد: bus.	hint after 
 plu_q6	plu:quiz		Which one is cats? دوس على الصورة اللي هي cats. قطط كتير!	quiz question 6
 plu_q6_right	plu:quiz		cats! قطط كتير.	after correct answer (plays after a cheer line)
 plu_q6_fix	plu:quiz		cats يعني قطط كتير. اختار الصورة اللي فيها أكتر من قطة.	hint after 2 wrong taps, gentle
+plu_q7	plu:quiz		Is it one, or many? شوف الكلاب. واحد ولا كتير؟	quiz question 7
+plu_q7_right	plu:quiz		dogs! كتير، يبقى بنزود s.	after correct answer (plays after a cheer line)
+plu_q7_fix	plu:quiz		أكتر من واحد، يبقى dogs.	hint after 2 wrong taps, gentle
+plu_q8	plu:quiz		Is it one, or many? شوف النجمة. واحدة ولا كتير؟	quiz question 8
+plu_q8_right	plu:quiz		star! واحدة بس.	after correct answer (plays after a cheer line)
+plu_q8_fix	plu:quiz		واحدة بس، يبقى من غير s.	hint after 2 wrong taps, gentle
+plu_q9	plu:quiz		Which one is boxes? دوس على اللي فيه boxes. أكتر من علبة.	quiz question 9
+plu_q9_right	plu:quiz		boxes! أكتر من علبة، يبقى boxes.	after correct answer (plays after a cheer line)
+plu_q9_fix	plu:quiz		boxes يعني أكتر من علبة. دوس على العلبتين.	hint after 2 wrong taps, gentle
 many_s01	many:lesson	Y	أهلاً يا مالك! لما نحب نسأل عن العدد، نقول: How many؟ يعني كام؟ وبعدها بنعد ونجاوب. يلا بينا!	lesson step 1 | on screen: How many ... ?
 many_s02	many:lesson		شوف التفاح! How many apples؟ كام تفاحة؟ عد معايا: one، two. Two apples! قول معايا: two apples!	repeat-after-me line, English words slow and clear | on screen: How many apples? Two apples.
 many_s03	many:lesson		وهنا بالونات! How many balloons؟ one، two، three. Three balloons! قول معايا: three balloons!	repeat-after-me line, English words slow and clear | on screen: How many balloons? Three balloons.
@@ -223,6 +250,15 @@ many_q5_fix	many:quiz		في بالونة واحدة بس. يبقى one.	hint aft
 many_q6	many:quiz		Which one is four cars? دوس على الصورة اللي فيها four cars. أربع عربيات!	quiz question 6
 many_q6_right	many:quiz		Four cars! أربع عربيات.	after correct answer (plays after a cheer line)
 many_q6_fix	many:quiz		four يعني أربعة. اختار الصورة اللي فيها أربع عربيات.	hint after 2 wrong taps, gentle
+many_q7	many:quiz		How many fish? عد السمك. كام سمكة؟	quiz question 7
+many_q7_right	many:quiz		six! ست سمكات.	after correct answer (plays after a cheer line)
+many_q7_fix	many:quiz		عد: one، two، لحد six. يبقى six.	hint after 2 wrong taps, gentle
+many_q8	many:quiz		How many flowers? عد الورد. كام وردة؟	quiz question 8
+many_q8_right	many:quiz		eight! تمن ورود.	after correct answer (plays after a cheer line)
+many_q8_fix	many:quiz		عد لحد eight. يبقى eight.	hint after 2 wrong taps, gentle
+many_q9	many:quiz		Which one is two cats? دوس على اللي فيه two cats. قطتين بس.	quiz question 9
+many_q9_right	many:quiz		two cats! قطتين بس.	after correct answer (plays after a cheer line)
+many_q9_fix	many:quiz		two يعني اتنين. دوس على القطتين.	hint after 2 wrong taps, gentle
 cnt_s01	cnt:lesson	Y	أهلاً يا مالك! في حاجات نقدر نعدها، زي التفاح. وفي حاجات مش بنعدها، زي الميه. النهارده هنفرق بينهم!	lesson step 1 | on screen: Can we count it?
 cnt_s02	cnt:lesson		شوف التفاح! نقدر نعده: one، two، three. three apples. قول معايا: three apples!	repeat-after-me line, English words slow and clear | on screen: three apples
 cnt_s03	cnt:lesson		وكمان الكتب! نقدر نعدها: two books. قول معايا: two books!	repeat-after-me line, English words slow and clear | on screen: two books
@@ -249,6 +285,15 @@ cnt_q5_fix	cnt:quiz		الأرز مش بنعده. بنقول some rice. يبقى 
 cnt_q6	cnt:quiz		Which one is some milk? دوس على الصورة اللي هي some milk. شوية لبن!	quiz question 6
 cnt_q6_right	cnt:quiz		some milk! شوية لبن.	after correct answer (plays after a cheer line)
 cnt_q6_fix	cnt:quiz		milk يعني لبن. اختار صورة كوباية اللبن.	hint after 2 wrong taps, gentle
+cnt_q7	cnt:quiz		Can we count it? المية دي، water. نعرف نعدها؟	quiz question 7
+cnt_q7_right	cnt:quiz		no! الماء مش بنعدّه. بنقول some water.	after correct answer (plays after a cheer line)
+cnt_q7_fix	cnt:quiz		water مش بنعدها. يبقى no.	hint after 2 wrong taps, gentle
+cnt_q8	cnt:quiz		Can we count it? الموزة دي، banana. نعرف نعدها؟	quiz question 8
+cnt_q8_right	cnt:quiz		yes! بنعد الموزة.	after correct answer (plays after a cheer line)
+cnt_q8_fix	cnt:quiz		banana بنعدها. واحدة موزة. يبقى yes.	hint after 2 wrong taps, gentle
+cnt_q9	cnt:quiz		Which one is some water? دوس على some water. فين المية؟	quiz question 9
+cnt_q9_right	cnt:quiz		some water! الماء هو water.	after correct answer (plays after a cheer line)
+cnt_q9_fix	cnt:quiz		water يعني مية. دوس على المية.	hint after 2 wrong taps, gentle
 prep_s01	prep:lesson	Y	أهلاً يا مالك! النهارده هنتعلم حروف الجر. حروف الجر بتقولنا المكان فين! هنقول العصفور فين: under، on، next to، in. يلا بينا!	lesson step 1 | on screen: Where is the bird?
 prep_s02	prep:lesson		العصفور ده تحت الترابيزة! under. under، يعني تحت. قول معايا: under!	repeat-after-me line, English words slow and clear | on screen: under
 prep_s03	prep:lesson		والعصفور ده على الصندوق! on. on، يعني على. قول معايا: on!	repeat-after-me line, English words slow and clear | on screen: on
@@ -273,6 +318,15 @@ prep_q5_fix	prep:quiz		under يعني تحت. دوس على العصفور ال�
 prep_q6	prep:quiz		Which one is in the box? دوس على الصورة اللي فيها العصفور in the box. جوه الصندوق!	quiz question 6
 prep_q6_right	prep:quiz		in the box! العصفور جوه الصندوق.	after correct answer (plays after a cheer line)
 prep_q6_fix	prep:quiz		in يعني جوه. دوس على العصفور اللي جوه الصندوق.	hint after 2 wrong taps, gentle
+prep_q7	prep:quiz		Where is the bird? In, on, under, or next to? بص على العصفور. هو فين؟	quiz question 7
+prep_q7_right	prep:quiz		in! العصفور جوّه العلبة.	after correct answer (plays after a cheer line)
+prep_q7_fix	prep:quiz		in يعني جوّه.	hint after 2 wrong taps, gentle
+prep_q8	prep:quiz		Where is the bird? In, on, under, or next to? العصفور تحت الترابيزة. نقول إيه؟	quiz question 8
+prep_q8_right	prep:quiz		under! تحت الترابيزة.	after correct answer (plays after a cheer line)
+prep_q8_fix	prep:quiz		under يعني تحت.	hint after 2 wrong taps, gentle
+prep_q9	prep:quiz		Which one is on the box? دوس على العصفور اللي on the box. فوق العلبة.	quiz question 9
+prep_q9_right	prep:quiz		on the box! فوق العلبة.	after correct answer (plays after a cheer line)
+prep_q9_fix	prep:quiz		on يعني فوق. دوس على العصفور اللي فوق العلبة.	hint after 2 wrong taps, gentle
 this_s01	this:lesson	Y	أهلاً يا مالك! النهارده هنتعلم كلمتين: this وthat. this لما الحاجة قريبة منك، وthat لما تبقى بعيدة. يلا بينا!	lesson step 1 | on screen: this   and   that
 this_s02	this:lesson		شوف الولد! التفاحة قريبة منه. نقول this. this apple. قول معايا: this apple!	repeat-after-me line, English words slow and clear | on screen: this apple
 this_s03	this:lesson		وهنا التفاحة بعيدة عنه. نقول that. that apple. قول معايا: that apple!	repeat-after-me line, English words slow and clear | on screen: that apple
@@ -299,6 +353,15 @@ this_q5_fix	this:quiz		العربية بعيدة، يبقى that.	hint after 2 w
 this_q6	this:quiz		Which one is this ball? دوس على الصورة اللي هي This is a ball. الكورة القريبة!	quiz question 6
 this_q6_right	this:quiz		This is a ball! الكورة القريبة.	after correct answer (plays after a cheer line)
 this_q6_fix	this:quiz		this يعني قريب. اختار الصورة اللي الكورة فيها قريبة.	hint after 2 wrong taps, gentle
+this_q7	this:quiz		Is it this, or that? البالونة دي قريبة منك.	quiz question 7
+this_q7_right	this:quiz		this! قريبة منك.	after correct answer (plays after a cheer line)
+this_q7_fix	this:quiz		القريبة بنقول عليها this.	hint after 2 wrong taps, gentle
+this_q8	this:quiz		Is it this, or that? العربية دي بعيدة عنك.	quiz question 8
+this_q8_right	this:quiz		that! بعيدة عنك.	after correct answer (plays after a cheer line)
+this_q8_fix	this:quiz		البعيدة بنقول عليها that.	hint after 2 wrong taps, gentle
+this_q9	this:quiz		Which one is that? دوس على that. اللي بعيد.	quiz question 9
+this_q9_right	this:quiz		that! اللي بعيد.	after correct answer (plays after a cheer line)
+this_q9_fix	this:quiz		that للبعيد. دوس على اللي بعيد.	hint after 2 wrong taps, gentle
 these_s01	these:lesson	Y	أهلاً يا مالك! عارف this وthat للحاجة الواحدة. النهارده هنعرف these وthose لما يبقوا أكتر من واحدة!	lesson step 1 | on screen: these · those
 these_s02	these:lesson		شوف! تلات تفاحات قريبين مني. these apples. قول معايا: these apples!	repeat-after-me line, English words slow and clear | on screen: these apples
 these_s03	these:lesson		والتفاح ده بعيد عني. those apples. قول معايا: those apples!	repeat-after-me line, English words slow and clear | on screen: those apples
@@ -325,6 +388,15 @@ these_q5_fix	these:quiz		البعيد كتير بنقول those.	hint after 2 wr
 these_q6	these:quiz		Which one is these? دوس على الصورة اللي هي These are balls. كور قريبة!	quiz question 6
 these_q6_right	these:quiz		These are balls! قريبين.	after correct answer (plays after a cheer line)
 these_q6_fix	these:quiz		these يعني دول، قريب مني. اختار القريب.	hint after 2 wrong taps, gentle
+these_q7	these:quiz		Is it these, or those? الكور دي قريبة منك.	quiz question 7
+these_q7_right	these:quiz		these! قريبة وكمان كتير.	after correct answer (plays after a cheer line)
+these_q7_fix	these:quiz		قريبة وكتير، يبقى these.	hint after 2 wrong taps, gentle
+these_q8	these:quiz		Is it these, or those? الكور دي بعيدة عنك.	quiz question 8
+these_q8_right	these:quiz		those! بعيدة وكتير.	after correct answer (plays after a cheer line)
+these_q8_fix	these:quiz		بعيدة وكتير، يبقى those.	hint after 2 wrong taps, gentle
+these_q9	these:quiz		Which one is those? دوس على those. بعيدة وكتير.	quiz question 9
+these_q9_right	these:quiz		those! بعيدة وكتير.	after correct answer (plays after a cheer line)
+these_q9_fix	these:quiz		those للبعيد. دوس على اللي بعيد.	hint after 2 wrong taps, gentle
 noun_s01	noun:lesson	Y	أهلاً يا مالك! الاسم، بالإنجليزي noun، هو اسم شخص أو حيوان أو مكان أو حاجة. يلا نشوف!	lesson step 1 | on screen: Nouns
 noun_s02	noun:lesson		ولد. boy. ده اسم شخص. قول معايا: boy!	repeat-after-me line, English words slow and clear | on screen: boy
 noun_s03	noun:lesson		بنت. girl. ده كمان اسم شخص. قول معايا: girl!	repeat-after-me line, English words slow and clear | on screen: girl
@@ -351,6 +423,15 @@ noun_q5_fix	noun:quiz		المدرسة مكان. يبقى place.	hint after 2 wro
 noun_q6	noun:quiz		Which one is an animal? دوس على الصورة اللي هي an animal. حيوان!	quiz question 6
 noun_q6_right	noun:quiz		an animal! الكلب حيوان.	after correct answer (plays after a cheer line)
 noun_q6_fix	noun:quiz		animal يعني حيوان. دوس على الكلب.	hint after 2 wrong taps, gentle
+noun_q7	noun:quiz		What kind of noun? الست دي، woman. noun من نوع إيه؟	quiz question 7
+noun_q7_right	noun:quiz		person! إنسان.	after correct answer (plays after a cheer line)
+noun_q7_fix	noun:quiz		woman إنسان، يبقى person.	hint after 2 wrong taps, gentle
+noun_q8	noun:quiz		What kind of noun? الكتب دي، books. noun من نوع إيه؟	quiz question 8
+noun_q8_right	noun:quiz		thing! حاجة.	after correct answer (plays after a cheer line)
+noun_q8_fix	noun:quiz		books حاجة بنمسكها، يبقى thing.	hint after 2 wrong taps, gentle
+noun_q9	noun:quiz		Which one is a place? دوس على a place. فين المكان؟	quiz question 9
+noun_q9_right	noun:quiz		a place! البيت مكان.	after correct answer (plays after a cheer line)
+noun_q9_fix	noun:quiz		place يعني مكان. دوس على البيت.	hint after 2 wrong taps, gentle
 pron_s01	pron:lesson	Y	أهلاً يا مالك! الضمير، pronoun، بيحل مكان الاسم. بدل ما نقول اسمك كل مرة، بنقول he أو she. يلا نشوف!	lesson step 1 | on screen: Pronouns
 pron_s02	pron:lesson		I يعني أنا. أنا مالك. I am Malek. قول معايا: I!	repeat-after-me line, English words slow and clear | on screen: I
 pron_s03	pron:lesson		you يعني إنت. قول معايا: you!	repeat-after-me line, English words slow and clear | on screen: you
@@ -377,6 +458,15 @@ pron_q5_fix	pron:quiz		الحاجة بنقول عليها it.	hint after 2 wrong
 pron_q6	pron:quiz		Which one is she? دوس على الصورة اللي هي she. البنت!	quiz question 6
 pron_q6_right	pron:quiz		she! البنت.	after correct answer (plays after a cheer line)
 pron_q6_fix	pron:quiz		she يعني هي، للبنت. دوس على البنت.	hint after 2 wrong taps, gentle
+pron_q7	pron:quiz		Which pronoun? الولد ده، boy. نقول عليه إيه؟	quiz question 7
+pron_q7_right	pron:quiz		he! الولد بنقول عليه he.	after correct answer (plays after a cheer line)
+pron_q7_fix	pron:quiz		boy ولد، يبقى he.	hint after 2 wrong taps, gentle
+pron_q8	pron:quiz		Which pronoun? القطة دي، cat. نقول عليها إيه؟	quiz question 8
+pron_q8_right	pron:quiz		it! الحيوان بنقول عليه it.	after correct answer (plays after a cheer line)
+pron_q8_fix	pron:quiz		cat حيوان، يبقى it.	hint after 2 wrong taps, gentle
+pron_q9	pron:quiz		Which one is they? دوس على they. ناس كتير.	quiz question 9
+pron_q9_right	pron:quiz		they! ناس كتير.	after correct answer (plays after a cheer line)
+pron_q9_fix	pron:quiz		they لناس كتير. دوس على الاتنين.	hint after 2 wrong taps, gentle
 heshe_s01	heshe:lesson	Y	أهلاً يا مالك! he للولد، وshe للبنت. يلا نشوف!	lesson step 1 | on screen: he · she
 heshe_s02	heshe:lesson		ولد. He is a boy. قول معايا: He is a boy!	repeat-after-me line, English words slow and clear | on screen: He is a boy.
 heshe_s03	heshe:lesson		راجل. He is a man. قول معايا: He is a man!	repeat-after-me line, English words slow and clear | on screen: He is a man.
@@ -401,6 +491,15 @@ heshe_q5_fix	heshe:quiz		he للولد. يبقى boy.	hint after 2 wrong taps, g
 heshe_q6	heshe:quiz		Which one is she? دوس على الصورة اللي هي she. البنت!	quiz question 6
 heshe_q6_right	heshe:quiz		she! البنت.	after correct answer (plays after a cheer line)
 heshe_q6_fix	heshe:quiz		she للبنت. دوس على البنت.	hint after 2 wrong taps, gentle
+heshe_q7	heshe:quiz		Is it he, or she? الولد ده، boy.	quiz question 7
+heshe_q7_right	heshe:quiz		he! ولد.	after correct answer (plays after a cheer line)
+heshe_q7_fix	heshe:quiz		الولد بنقول عليه he.	hint after 2 wrong taps, gentle
+heshe_q8	heshe:quiz		Is it he, or she? الست دي، woman.	quiz question 8
+heshe_q8_right	heshe:quiz		she! بنت.	after correct answer (plays after a cheer line)
+heshe_q8_fix	heshe:quiz		البنت بنقول عليها she.	hint after 2 wrong taps, gentle
+heshe_q9	heshe:quiz		Which one is he? دوس على he. فين الولد؟	quiz question 9
+heshe_q9_right	heshe:quiz		he! الولد.	after correct answer (plays after a cheer line)
+heshe_q9_fix	heshe:quiz		he للولد. دوس على الولد.	hint after 2 wrong taps, gentle
 it_s01	it:lesson	Y	أهلاً يا مالك! it بنقولها على الحاجات وعلى الحيوانات. مش للولد ولا للبنت. يلا نشوف!	lesson step 1 | on screen: it
 it_s02	it:lesson		كلب. It is a dog. قول معايا: It is a dog!	repeat-after-me line, English words slow and clear | on screen: It is a dog.
 it_s03	it:lesson		قطة. It is a cat. قول معايا: It is a cat!	repeat-after-me line, English words slow and clear | on screen: It is a cat.
@@ -425,6 +524,15 @@ it_q5_fix	it:quiz		الحيوان بنقول it.	hint after 2 wrong taps, gentle
 it_q6	it:quiz		Which one is it? دوس على الصورة اللي نقول عليها it. مش الولد!	quiz question 6
 it_q6_right	it:quiz		it! العربية.	after correct answer (plays after a cheer line)
 it_q6_fix	it:quiz		it للحاجة. دوس على العربية.	hint after 2 wrong taps, gentle
+it_q7	it:quiz		Which word? العربية دي، car.	quiz question 7
+it_q7_right	it:quiz		it! العربية حاجة.	after correct answer (plays after a cheer line)
+it_q7_fix	it:quiz		car حاجة، يبقى it.	hint after 2 wrong taps, gentle
+it_q8	it:quiz		It is an blank . التفاحة دي، apple.	quiz question 8
+it_q8_right	it:quiz		an apple! صح.	after correct answer (plays after a cheer line)
+it_q8_fix	it:quiz		apple تبدأ بحرف متحرك، يبقى an apple.	hint after 2 wrong taps, gentle
+it_q9	it:quiz		Which one is it? دوس على it. حاجة مش ولد ولا بنت.	quiz question 9
+it_q9_right	it:quiz		it! القطة.	after correct answer (plays after a cheer line)
+it_q9_fix	it:quiz		it للحيوان والحاجات. دوس على القطة.	hint after 2 wrong taps, gentle
 they_s01	they:lesson	Y	أهلاً يا مالك! النهارده هنتعلم أنا، وإنت، وإحنا، وهم بالإنجليزي. يلا نبدأ!	lesson step 1 | on screen: I · you · we · they
 they_s02	they:lesson		أنا واحد. I. قول معايا: I!	repeat-after-me line, English words slow and clear | on screen: I
 they_s03	they:lesson		لما أكلم واحد قدامي، أقول you. قول معايا: you!	repeat-after-me line, English words slow and clear | on screen: you
@@ -451,6 +559,15 @@ they_q5_fix	they:quiz		اللي بكلمه بنقول you.	hint after 2 wrong ta
 they_q6	they:quiz		Which one is we? دوس على الصورة اللي هي we. أنا وإنت!	quiz question 6
 they_q6_right	they:quiz		we! إحنا مع بعض.	after correct answer (plays after a cheer line)
 they_q6_fix	they:quiz		we يعني إحنا. اختار اتنين مع بعض.	hint after 2 wrong taps, gentle
+they_q7	they:quiz		Which pronoun? لو بتتكلم عن نفسك، تقول إيه؟	quiz question 7
+they_q7_right	they:quiz		I! أنا.	after correct answer (plays after a cheer line)
+they_q7_fix	they:quiz		لما تتكلم عن نفسك، يبقى I.	hint after 2 wrong taps, gentle
+they_q8	they:quiz		Which pronoun? ناس تانية، مش معاك. نقول عليهم إيه؟	quiz question 8
+they_q8_right	they:quiz		they! ناس تانية.	after correct answer (plays after a cheer line)
+they_q8_fix	they:quiz		they لناس تانية. we لما تكون معاهم.	hint after 2 wrong taps, gentle
+they_q9	they:quiz		Which one is I? دوس على I. أنت.	quiz question 9
+they_q9_right	they:quiz		I! أنت.	after correct answer (plays after a cheer line)
+they_q9_fix	they:quiz		I لواحد بيتكلم عن نفسه. دوس على الولد.	hint after 2 wrong taps, gentle
 verb_s01	verb:lesson	Y	أهلاً يا مالك! الفعل، verb، هو كلمة بتقول حد بيعمل إيه. زي بيجري، وبيعوم، وبينط. يلا نشوف!	lesson step 1 | on screen: Verbs
 verb_s02	verb:lesson		ده بيجري! run. قول معايا: run!	repeat-after-me line, English words slow and clear | on screen: run
 verb_s03	verb:lesson		وده بيعوم! swim. قول معايا: swim!	repeat-after-me line, English words slow and clear | on screen: swim
@@ -477,6 +594,15 @@ verb_q5_fix	verb:quiz		بينط. يبقى jump.	hint after 2 wrong taps, gentle
 verb_q6	verb:quiz		Which one is walk? دوس على الصورة اللي هي walk. الماشي!	quiz question 6
 verb_q6_right	verb:quiz		walk! ماشي.	after correct answer (plays after a cheer line)
 verb_q6_fix	verb:quiz		walk يعني يمشي. دوس على الماشي.	hint after 2 wrong taps, gentle
+verb_q7	verb:quiz		What is the verb? الولد بياكل. الفعل إيه؟	quiz question 7
+verb_q7_right	verb:quiz		eat! بياكل.	after correct answer (plays after a cheer line)
+verb_q7_fix	verb:quiz		الأكل فعله eat.	hint after 2 wrong taps, gentle
+verb_q8	verb:quiz		What is the verb? الولد بيقرأ. الفعل إيه؟	quiz question 8
+verb_q8_right	verb:quiz		read! بيقرأ.	after correct answer (plays after a cheer line)
+verb_q8_fix	verb:quiz		القراية فعلها read.	hint after 2 wrong taps, gentle
+verb_q9	verb:quiz		Which one is sleep? دوس على sleep. اللي نايم.	quiz question 9
+verb_q9_right	verb:quiz		sleep! نايم.	after correct answer (plays after a cheer line)
+verb_q9_fix	verb:quiz		sleep يعني نايم. دوس على النايم.	hint after 2 wrong taps, gentle
 can_s01	can:lesson	Y	يا أهلاً يا مالك! النهارده هنتعلم كلمتين: can، يعني أقدر. وcan't، يعني مقدرش. بنقول بيهم أنا أقدر أعمل إيه، ومقدرش أعمل إيه. يلا بينا!	lesson step 1 | on screen: can  and  can't
 can_s02	can:lesson		شوف الولد بيعوم! I can swim. يعني أنا أقدر أعوم. can، يعني أقدر. قول معايا: I can swim!	repeat-after-me line, English words slow and clear | on screen: I can swim.
 can_s03	can:lesson		وهنا علامة إكس! I can't swim. يعني أنا مقدرش أعوم. can't، يعني مقدرش. قول معايا: I can't swim!	repeat-after-me line, English words slow and clear | on screen: I can't swim.
@@ -504,6 +630,15 @@ can_q5_fix	can:quiz		مفيش علامة إكس، يبقى can.	hint after 2 wro
 can_q6	can:quiz		Which one is I can swim? دوس على الصورة اللي هي I can swim. أنا أقدر أعوم!	quiz question 6
 can_q6_right	can:quiz		I can swim! الولد بيعوم.	after correct answer (plays after a cheer line)
 can_q6_fix	can:quiz		can swim يعني بيعوم. دوس على الصورة اللي بتعوم من غير إكس.	hint after 2 wrong taps, gentle
+can_q7	can:quiz		It can swim, or It can't swim? السمكة تعرف تعوم. can ولا can't؟	quiz question 7
+can_q7_right	can:quiz		can swim! السمكة تعوم.	after correct answer (plays after a cheer line)
+can_q7_fix	can:quiz		السمكة تعرف تعوم، يبقى can.	hint after 2 wrong taps, gentle
+can_q8	can:quiz		It can fly, or It can't fly? الفيل مبيعرفش يطير. can ولا can't؟	quiz question 8
+can_q8_right	can:quiz		can't fly! الفيل مبيطيرش.	after correct answer (plays after a cheer line)
+can_q8_fix	can:quiz		مبيعرفش يطير، يبقى can't.	hint after 2 wrong taps, gentle
+can_q9	can:quiz		Which one is I can't swim? دوس على اللي عليه علامة ❌. اللي can't swim.	quiz question 9
+can_q9_right	can:quiz		can't swim! مبيعرفش يعوم.	after correct answer (plays after a cheer line)
+can_q9_fix	can:quiz		اللي عليه ❌ هو can't. دوس عليه.	hint after 2 wrong taps, gentle
 tobe_s01	tobe:lesson	Y	أهلاً يا مالك! النهارده هنتعلم am وis وare. كلمات صغيرة بنقول بيها مين هو إيه!	lesson step 1 | on screen: am · is · are
 tobe_s02	tobe:lesson		I am happy. مع I بنقول am. قول معايا: I am happy!	repeat-after-me line, English words slow and clear | on screen: I am happy.
 tobe_s03	tobe:lesson		He is tall. مع he بنقول is. قول معايا: He is tall!	repeat-after-me line, English words slow and clear | on screen: He is tall.
@@ -530,6 +665,15 @@ tobe_q5_fix	tobe:quiz		مع they بنقول are.	hint after 2 wrong taps, gentle
 tobe_q6	tobe:quiz		Which one is she is? دوس على الصورة اللي هي She is nice. البنت!	quiz question 6
 tobe_q6_right	tobe:quiz		She is nice! البنت.	after correct answer (plays after a cheer line)
 tobe_q6_fix	tobe:quiz		she للبنت. دوس على البنت.	hint after 2 wrong taps, gentle
+tobe_q7	tobe:quiz		I blank a boy. أنا ولد. نستخدم إيه مع I؟	quiz question 7
+tobe_q7_right	tobe:quiz		I am! مع I بنقول am.	after correct answer (plays after a cheer line)
+tobe_q7_fix	tobe:quiz		مع I دايماً am.	hint after 2 wrong taps, gentle
+tobe_q8	tobe:quiz		She blank my sister. دي أختي. نستخدم إيه مع she؟	quiz question 8
+tobe_q8_right	tobe:quiz		she is! مع she بنقول is.	after correct answer (plays after a cheer line)
+tobe_q8_fix	tobe:quiz		مع she بنقول is.	hint after 2 wrong taps, gentle
+tobe_q9	tobe:quiz		Which one is they are? دوس على they are. ناس كتير.	quiz question 9
+tobe_q9_right	tobe:quiz		they are! ناس كتير.	after correct answer (plays after a cheer line)
+tobe_q9_fix	tobe:quiz		they للكتير. دوس على الاتنين.	hint after 2 wrong taps, gentle
 nbe_s01	nbe:lesson	Y	أهلاً يا مالك! لو عايزين نقول لأ، نزود كلمة not بعد am أو is أو are. يلا نشوف!	lesson step 1 | on screen: is not · are not
 nbe_s02	nbe:lesson		شوف علامة الإكس! It is not a dog. يعني ده مش كلب. قول معايا: It is not a dog!	repeat-after-me line, English words slow and clear | on screen: It is not a dog.
 nbe_s03	nbe:lesson		وهنا إكس تاني! It is not a cat. يعني ده مش قطة. قول معايا: It is not a cat!	repeat-after-me line, English words slow and clear | on screen: It is not a cat.
@@ -556,6 +700,15 @@ nbe_q5_fix	nbe:quiz		إكس يعني not. is not تبقى isn't.	hint after 2 wr
 nbe_q6	nbe:quiz		Which one is not a dog? دوس على الصورة اللي مش كلب. It is not a dog!	quiz question 6
 nbe_q6_right	nbe:quiz		It is not a dog! القطة.	after correct answer (plays after a cheer line)
 nbe_q6_fix	nbe:quiz		مش كلب يعني القطة. دوس على القطة.	hint after 2 wrong taps, gentle
+nbe_q7	nbe:quiz		It blank a cat. دي قطة. عايزين نقول إنها قطة.	quiz question 7
+nbe_q7_right	nbe:quiz		is! هي قطة فعلاً.	after correct answer (plays after a cheer line)
+nbe_q7_fix	nbe:quiz		هي قطة، يبقى is a cat.	hint after 2 wrong taps, gentle
+nbe_q8	nbe:quiz		They blank sad. هم زعلانين.	quiz question 8
+nbe_q8_right	nbe:quiz		are! زعلانين فعلاً.	after correct answer (plays after a cheer line)
+nbe_q8_fix	nbe:quiz		زعلانين، يبقى are sad.	hint after 2 wrong taps, gentle
+nbe_q9	nbe:quiz		Which one is not happy? دوس على اللي not happy. مش مبسوط.	quiz question 9
+nbe_q9_right	nbe:quiz		not happy! زعلان.	after correct answer (plays after a cheer line)
+nbe_q9_fix	nbe:quiz		اللي مش مبسوط هو not happy. دوس على الزعلان.	hint after 2 wrong taps, gentle
 adj_s01	adj:lesson	Y	يا أهلاً يا مالك! إيه هي الصفات يا شاطر؟ الصفة هي كلمة بتوصف شخص أو حاجة معينة. زي: fat، tall، sad، fast. يلا بينا!	lesson step 1 | on screen: fat · tall · sad · fast
 adj_s02	adj:lesson		شوف شلبي بقى تخين! Shalabi is fat. fat، يعني تخين. قول معايا: fat!	repeat-after-me line, English words slow and clear | on screen: Shalabi is fat.
 adj_s03	adj:lesson		وشوف شلبي بقى رفيع! Shalabi is thin. thin، يعني رفيع. قول معايا: thin!	repeat-after-me line, English words slow and clear | on screen: Shalabi is thin.
@@ -584,6 +737,15 @@ adj_q5_fix	adj:quiz		الوش بيعيط. يبقى sad.	hint after 2 wrong taps,
 adj_q6	adj:quiz		Is it fast, or slow? السلحفاة دي بتمشي براحة. هي fast ولا slow؟	quiz question 6
 adj_q6_right	adj:quiz		slow! السلحفاة بطيئة.	after correct answer (plays after a cheer line)
 adj_q6_fix	adj:quiz		السلحفاة بتمشي براحة. يبقى slow.	hint after 2 wrong taps, gentle
+adj_q7	adj:quiz		Which one is big? دوس على big. اللي كبير.	quiz question 7
+adj_q7_right	adj:quiz		big! الفيل كبير.	after correct answer (plays after a cheer line)
+adj_q7_fix	adj:quiz		big يعني كبير. دوس على الكبير.	hint after 2 wrong taps, gentle
+adj_q8	adj:quiz		Is it big, or small? العصفور ده صغير أوي.	quiz question 8
+adj_q8_right	adj:quiz		small! صغير.	after correct answer (plays after a cheer line)
+adj_q8_fix	adj:quiz		small يعني صغير.	hint after 2 wrong taps, gentle
+adj_q9	adj:quiz		Which one is happy? دوس على happy. اللي مبسوط.	quiz question 9
+adj_q9_right	adj:quiz		happy! مبسوط.	after correct answer (plays after a cheer line)
+adj_q9_fix	adj:quiz		happy يعني مبسوط. دوس على المبسوط.	hint after 2 wrong taps, gentle
 isit_s01	isit:lesson	Y	أهلاً يا مالك! النهارده هنتعلم نسأل. Is it a dog؟ يعني هل ده كلب؟ يلا نشوف!	lesson step 1 | on screen: Is it ...?
 isit_s02	isit:lesson		Is it a dog؟ يعني هل ده كلب؟ قول معايا: Is it a dog?	repeat-after-me line, English words slow and clear | on screen: Is it a dog?
 isit_s03	isit:lesson		والإجابة: Yes, it is. يعني أيوه هو كلب. قول معايا: Yes, it is!	repeat-after-me line, English words slow and clear | on screen: Yes, it is.
@@ -609,6 +771,15 @@ isit_q5_fix	isit:quiz		دي قطة. يبقى Yes, it is.	hint after 2 wrong taps
 isit_q6	isit:quiz		Which one is a ball? دوس على الصورة اللي هي a ball. الكورة!	quiz question 6
 isit_q6_right	isit:quiz		a ball! الكورة.	after correct answer (plays after a cheer line)
 isit_q6_fix	isit:quiz		ball يعني كورة. دوس على الكورة.	hint after 2 wrong taps, gentle
+isit_q7	isit:quiz		Is it an elephant? شوف الصورة. ده فيل؟	quiz question 7
+isit_q7_right	isit:quiz		Yes, it is! فيل.	after correct answer (plays after a cheer line)
+isit_q7_fix	isit:quiz		ده فيل، يبقى Yes, it is.	hint after 2 wrong taps, gentle
+isit_q8	isit:quiz		Is it a ball? شوف الصورة. دي كورة؟	quiz question 8
+isit_q8_right	isit:quiz		No, it isn't! دي عربية.	after correct answer (plays after a cheer line)
+isit_q8_fix	isit:quiz		دي عربية مش كورة، يبقى No, it isn't.	hint after 2 wrong taps, gentle
+isit_q9	isit:quiz		Which one is a cat? دوس على a cat. فين القطة؟	quiz question 9
+isit_q9_right	isit:quiz		a cat! قطة.	after correct answer (plays after a cheer line)
+isit_q9_fix	isit:quiz		القطة هي cat. دوس على القطة.	hint after 2 wrong taps, gentle
 what_s01	what:lesson	Y	أهلاً يا مالك! النهارده هنتعلم نسأل: What is it؟ يعني ده إيه؟ ونجاوب It is a ... يلا نشوف!	lesson step 1 | on screen: What is it?
 what_s02	what:lesson		شوف! What is it؟ يعني ده إيه؟ قول معايا: What is it?	repeat-after-me line, English words slow and clear | on screen: What is it?
 what_s03	what:lesson		الإجابة: It is an apple. يعني ده تفاحة. قول معايا: It is an apple!	repeat-after-me line, English words slow and clear | on screen: It is an apple.
@@ -634,6 +805,15 @@ what_q5_fix	what:quiz		ده كلب. يبقى It is a dog.	hint after 2 wrong tap
 what_q6	what:quiz		Which one is a car? دوس على الصورة اللي هي a car. العربية!	quiz question 6
 what_q6_right	what:quiz		a car! العربية.	after correct answer (plays after a cheer line)
 what_q6_fix	what:quiz		car يعني عربية. دوس على العربية.	hint after 2 wrong taps, gentle
+what_q7	what:quiz		What is it? ده إيه؟	quiz question 7
+what_q7_right	what:quiz		It is a fish! سمكة.	after correct answer (plays after a cheer line)
+what_q7_fix	what:quiz		دي سمكة، يبقى It is a fish.	hint after 2 wrong taps, gentle
+what_q8	what:quiz		What is it? ده إيه؟	quiz question 8
+what_q8_right	what:quiz		It is an elephant! فيل.	after correct answer (plays after a cheer line)
+what_q8_fix	what:quiz		ده فيل، يبقى It is an elephant.	hint after 2 wrong taps, gentle
+what_q9	what:quiz		Which one is an apple? دوس على an apple. فين التفاحة؟	quiz question 9
+what_q9_right	what:quiz		an apple! تفاحة.	after correct answer (plays after a cheer line)
+what_q9_fix	what:quiz		التفاحة هي apple. دوس على التفاحة.	hint after 2 wrong taps, gentle
 have_s01	have:lesson	Y	أهلاً يا مالك! النهارده هنتعلم have وhas. يعني عندي، وعنده. يلا نشوف!	lesson step 1 | on screen: have · has
 have_s02	have:lesson		I have a ball. يعني أنا عندي كورة. قول معايا: I have a ball!	repeat-after-me line, English words slow and clear | on screen: I have a ball.
 have_s03	have:lesson		You have a book. يعني انت عندك كتاب. قول معايا: You have a book!	repeat-after-me line, English words slow and clear | on screen: You have a book.
@@ -660,6 +840,15 @@ have_q5_fix	have:quiz		It بتاخد has.	hint after 2 wrong taps, gentle
 have_q6	have:quiz		They blank a cat. هم عندهم قطة. have ولا has؟	quiz question 6
 have_q6_right	have:quiz		They have a cat! تمام.	after correct answer (plays after a cheer line)
 have_q6_fix	have:quiz		They بتاخد have.	hint after 2 wrong taps, gentle
+have_q7	have:quiz		She blank a doll. البنت معاها عروسة.	quiz question 7
+have_q7_right	have:quiz		has! مع she بنقول has.	after correct answer (plays after a cheer line)
+have_q7_fix	have:quiz		مع she بنقول has a doll.	hint after 2 wrong taps, gentle
+have_q8	have:quiz		I blank two eyes. أنا عندي عينين.	quiz question 8
+have_q8_right	have:quiz		have! مع I بنقول have.	after correct answer (plays after a cheer line)
+have_q8_fix	have:quiz		مع I بنقول have.	hint after 2 wrong taps, gentle
+have_q9	have:quiz		It blank a tail. الكلب عنده ديل.	quiz question 9
+have_q9_right	have:quiz		has! مع it بنقول has.	after correct answer (plays after a cheer line)
+have_q9_fix	have:quiz		مع it بنقول has.	hint after 2 wrong taps, gentle
 hish_s01	hish:lesson	Y	أهلاً يا مالك! النهارده هنتعلم his وher. his يعني بتاع الولد. وher يعني بتاعة البنت. يلا بينا!	lesson step 1 | on screen: his · her
 hish_s02	hish:lesson		شوف الولد ده. الكورة بتاعته. نقول his ball. قول معايا: his ball!	repeat-after-me line, English words slow and clear | on screen: his ball
 hish_s03	hish:lesson		وشوف البنت دي. الشنطة بتاعتها. نقول her bag. قول معايا: her bag!	repeat-after-me line, English words slow and clear | on screen: her bag
@@ -686,6 +875,15 @@ hish_q5_fix	hish:quiz		بنت يبقى her.	hint after 2 wrong taps, gentle
 hish_q6	hish:quiz		Which one is his? دوس على الصورة اللي هي his. بتاع الولد!	quiz question 6
 hish_q6_right	hish:quiz		his! الولد.	after correct answer (plays after a cheer line)
 hish_q6_fix	hish:quiz		his يعني بتاع الولد. دوس على الولد.	hint after 2 wrong taps, gentle
+hish_q7	hish:quiz		This is blank hat. الطاقية دي بتاعة الولد.	quiz question 7
+hish_q7_right	hish:quiz		his! بتاعت الولد.	after correct answer (plays after a cheer line)
+hish_q7_fix	hish:quiz		الولد، يبقى his.	hint after 2 wrong taps, gentle
+hish_q8	hish:quiz		This is blank cap. الكاب ده بتاع البنت.	quiz question 8
+hish_q8_right	hish:quiz		her! بتاع البنت.	after correct answer (plays after a cheer line)
+hish_q8_fix	hish:quiz		البنت، يبقى her.	hint after 2 wrong taps, gentle
+hish_q9	hish:quiz		Which one is her? دوس على her. فين البنت؟	quiz question 9
+hish_q9_right	hish:quiz		her! البنت.	after correct answer (plays after a cheer line)
+hish_q9_fix	hish:quiz		her للبنت. دوس على البنت.	hint after 2 wrong taps, gentle
 pres_s01	pres:lesson	Y	أهلاً يا مالك! النهارده هنتكلم عن اللي بنعمله كل يوم. زي I eat. وHe eats. يلا نشوف!	lesson step 1 | on screen: I eat · He eats
 pres_s02	pres:lesson		I eat. يعني أنا باكل. قول معايا: I eat!	repeat-after-me line, English words slow and clear | on screen: I eat.
 pres_s03	pres:lesson		They run. يعني هم بيجروا. قول معايا: They run!	repeat-after-me line, English words slow and clear | on screen: They run.
@@ -712,6 +910,15 @@ pres_q5_fix	pres:quiz		We مفيهاش s. يبقى swim.	hint after 2 wrong taps
 pres_q6	pres:quiz		It blank . الحيوان بيجري. run ولا runs؟	quiz question 6
 pres_q6_right	pres:quiz		It runs! تمام.	after correct answer (plays after a cheer line)
 pres_q6_fix	pres:quiz		It بتاخد s. يبقى runs.	hint after 2 wrong taps, gentle
+pres_q7	pres:quiz		He blank . هو بيجري كل يوم.	quiz question 7
+pres_q7_right	pres:quiz		runs! مع he بنزود s.	after correct answer (plays after a cheer line)
+pres_q7_fix	pres:quiz		مع he بنزود s، يبقى runs.	hint after 2 wrong taps, gentle
+pres_q8	pres:quiz		I blank . أنا بنام.	quiz question 8
+pres_q8_right	pres:quiz		sleep! مع I من غير s.	after correct answer (plays after a cheer line)
+pres_q8_fix	pres:quiz		مع I من غير s، يبقى sleep.	hint after 2 wrong taps, gentle
+pres_q9	pres:quiz		She blank . هي بتاكل.	quiz question 9
+pres_q9_right	pres:quiz		eats! مع she بنزود s.	after correct answer (plays after a cheer line)
+pres_q9_fix	pres:quiz		مع she بنزود s، يبقى eats.	hint after 2 wrong taps, gentle
 nsimp_s01	nsimp:lesson	Y	أهلاً يا مالك! النهارده هنتعلم النفي. don't وdoesn't. يعني لأ، مش بعمل. يلا بينا!	lesson step 1 | on screen: don't · doesn't
 nsimp_s02	nsimp:lesson		I don't eat. يعني أنا مباكلش. قول معايا: I don't eat!	repeat-after-me line, English words slow and clear | on screen: I don't eat.
 nsimp_s03	nsimp:lesson		They don't run. يعني هم مبيجروش. قول معايا: They don't run!	repeat-after-me line, English words slow and clear | on screen: They don't run.
@@ -738,6 +945,15 @@ nsimp_q5_fix	nsimp:quiz		We بتاخد don't.	hint after 2 wrong taps, gentle
 nsimp_q6	nsimp:quiz		It blank run. علامة إكس! الحيوان مبيجريش. don't ولا doesn't؟	quiz question 6
 nsimp_q6_right	nsimp:quiz		It doesn't run! تمام.	after correct answer (plays after a cheer line)
 nsimp_q6_fix	nsimp:quiz		It بتاخد doesn't.	hint after 2 wrong taps, gentle
+nsimp_q7	nsimp:quiz		He blank swim. هو مبيعرفش يعوم.	quiz question 7
+nsimp_q7_right	nsimp:quiz		doesn't! مع he بنقول doesn't.	after correct answer (plays after a cheer line)
+nsimp_q7_fix	nsimp:quiz		مع he بنقول doesn't swim.	hint after 2 wrong taps, gentle
+nsimp_q8	nsimp:quiz		I blank run. أنا مش بجري.	quiz question 8
+nsimp_q8_right	nsimp:quiz		don't! مع I بنقول don't.	after correct answer (plays after a cheer line)
+nsimp_q8_fix	nsimp:quiz		مع I بنقول don't run.	hint after 2 wrong taps, gentle
+nsimp_q9	nsimp:quiz		They blank eat. هم مش بياكلوا.	quiz question 9
+nsimp_q9_right	nsimp:quiz		don't! مع they بنقول don't.	after correct answer (plays after a cheer line)
+nsimp_q9_fix	nsimp:quiz		مع they بنقول don't eat.	hint after 2 wrong taps, gentle
 qz1_s01	qz1:lesson	Y	أهلاً يا مالك! ده اختبار الباب الأول. فيه a وan، والأرقام، والمفرد والجمع. يلا نشوف شطارتك!	lesson step 1 | on screen: Quiz 1
 qz1_s02	qz1:lesson		جاهز يا وحش؟ ركز كويس، وخد وقتك. بالتوفيق!	lesson step 2 | on screen: Good luck!
 qz1_q1	qz1:quiz		blank apple. تفاحة. a ولا an؟	quiz question 1

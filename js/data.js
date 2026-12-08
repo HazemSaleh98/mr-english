@@ -242,6 +242,139 @@
   /* extra units from the book TOC */
   const MORE = (typeof module !== 'undefined' ? require('./lessons2.js') : root.MRE_MORE)({ E, TX });
   MORE.forEach((l) => LESSONS.push(l));
+  /* Extra exercises per chapter: same style and same place as the existing quiz items.
+     Built from the KG curriculum in the app; NOT matched to book page photos (none received yet). */
+  (function addChapterExercises() {
+    const EX = {
+      aan: [
+        { id: 'aan_q7', vis: E('🍎'), prompt: 'a  or  an  ?', say: 'التفاحة دي، apple. نقول a ولا an؟', type: 'word', opts: ['a', 'an'], ans: 'an', right: 'an apple! apple بتبدأ بحرف متحرك، يبقى an.', fix: 'apple بتبدأ بـ a، وحرف a متحرك. يبقى an apple.' },
+        { id: 'aan_q8', vis: E('🐟'), prompt: 'a  or  an  ?', say: 'السمكة دي، fish. نقول a ولا an؟', type: 'word', opts: ['a', 'an'], ans: 'a', right: 'a fish! fish بتبدأ بحرف ساكن، f.', fix: 'fish بتبدأ بحرف ساكن. يبقى a fish.' },
+        { id: 'aan_q9', vis: TX('a car'), prompt: 'Which one is  a car ?', say: 'دوس على الصورة اللي هي a car. فين العربية؟', type: 'pic', opts: [E('🚗'), E('🍎')], ans: 0, right: 'a car! عربيتك يا بطل.', fix: 'العربية هي car. دوس على العربية.' }
+      ],
+      num: [
+        { id: 'num_q7', vis: { k: 'grp', e: '🐟', n: 4 }, prompt: 'How many?', say: 'عد السمك معايا. كام سمكة؟', type: 'word', opts: ['three', 'four', 'five'], ans: 'four', right: 'four! أربع سمكات. شاطر!', fix: 'عد واحدة واحدة: one، two، three، four. يبقى four.' },
+        { id: 'num_q8', vis: { k: 'grp', e: '🌸', n: 9 }, prompt: 'How many?', say: 'عد الورد. كام وردة؟', type: 'word', opts: ['eight', 'nine', 'ten'], ans: 'nine', right: 'nine! تسع ورود. عظمة!', fix: 'عد: one، two، لحد nine. يبقى nine.' },
+        { id: 'num_q9', vis: TX('three'), prompt: 'Which one is  three ?', say: 'دوس على اللي فيه three بالونات.', type: 'pic', opts: [{ k: 'grp', e: '🎈', n: 2 }, { k: 'grp', e: '🎈', n: 3 }, { k: 'grp', e: '🎈', n: 5 }], ans: 1, right: 'three! تلات بالونات.', fix: 'three يعني تلاتة. دوس على التلات بالونات.' }
+      ],
+      plu: [
+        { id: 'plu_q7', vis: { k: 'grp', e: '🐶', n: 3 }, prompt: 'one  or  many ?', say: 'شوف الكلاب. واحد ولا كتير؟', type: 'word', opts: ['dog', 'dogs'], ans: 'dogs', right: 'dogs! كتير، يبقى بنزود s.', fix: 'أكتر من واحد، يبقى dogs.' },
+        { id: 'plu_q8', vis: { k: 'grp', e: '⭐', n: 1 }, prompt: 'one  or  many ?', say: 'شوف النجمة. واحدة ولا كتير؟', type: 'word', opts: ['star', 'stars'], ans: 'star', right: 'star! واحدة بس.', fix: 'واحدة بس، يبقى من غير s.' },
+        { id: 'plu_q9', vis: TX('boxes'), prompt: 'Which one is  boxes ?', say: 'دوس على اللي فيه boxes. أكتر من علبة.', type: 'pic', opts: [{ k: 'grp', e: '📦', n: 2 }, { k: 'grp', e: '📦', n: 1 }], ans: 0, right: 'boxes! أكتر من علبة، يبقى boxes.', fix: 'boxes يعني أكتر من علبة. دوس على العلبتين.' }
+      ],
+      many: [
+        { id: 'many_q7', vis: { k: 'grp', e: '🐟', n: 6 }, prompt: 'How many fish?', say: 'عد السمك. كام سمكة؟', type: 'word', opts: ['five', 'six', 'seven'], ans: 'six', right: 'six! ست سمكات.', fix: 'عد: one، two، لحد six. يبقى six.' },
+        { id: 'many_q8', vis: { k: 'grp', e: '🌸', n: 8 }, prompt: 'How many flowers?', say: 'عد الورد. كام وردة؟', type: 'word', opts: ['seven', 'eight', 'nine'], ans: 'eight', right: 'eight! تمن ورود.', fix: 'عد لحد eight. يبقى eight.' },
+        { id: 'many_q9', vis: TX('two cats'), prompt: 'Which one is  two cats ?', say: 'دوس على اللي فيه two cats. قطتين بس.', type: 'pic', opts: [{ k: 'grp', e: '🐱', n: 2 }, { k: 'grp', e: '🐱', n: 3 }, { k: 'grp', e: '🐱', n: 1 }], ans: 0, right: 'two cats! قطتين بس.', fix: 'two يعني اتنين. دوس على القطتين.' }
+      ],
+      cnt: [
+        { id: 'cnt_q7', vis: E('💧'), prompt: 'Can we count it?', say: 'المية دي، water. نعرف نعدها؟', type: 'word', opts: ['yes', 'no'], ans: 'no', right: 'no! الماء مش بنعدّه. بنقول some water.', fix: 'water مش بنعدها. يبقى no.' },
+        { id: 'cnt_q8', vis: E('🍌'), prompt: 'Can we count it?', say: 'الموزة دي، banana. نعرف نعدها؟', type: 'word', opts: ['yes', 'no'], ans: 'yes', right: 'yes! بنعد الموزة.', fix: 'banana بنعدها. واحدة موزة. يبقى yes.' },
+        { id: 'cnt_q9', vis: TX('some water'), prompt: 'Which one is  some water ?', say: 'دوس على some water. فين المية؟', type: 'pic', opts: [E('💧'), E('🍪'), E('⚽')], ans: 0, right: 'some water! الماء هو water.', fix: 'water يعني مية. دوس على المية.' }
+      ],
+      prep: [
+        { id: 'prep_q7', vis: SC('box', 'in'), prompt: 'The bird is ___ the box.', say: 'بص على العصفور. هو فين؟', type: 'word', opts: ['in', 'on', 'under', 'next to'], ans: 'in', right: 'in! العصفور جوّه العلبة.', fix: 'in يعني جوّه.' },
+        { id: 'prep_q8', vis: SC('table', 'under'), prompt: 'The bird is ___ the table.', say: 'العصفور تحت الترابيزة. نقول إيه؟', type: 'word', opts: ['in', 'on', 'under', 'next to'], ans: 'under', right: 'under! تحت الترابيزة.', fix: 'under يعني تحت.' },
+        { id: 'prep_q9', vis: TX('on the box'), prompt: 'Which one is  on the box ?', say: 'دوس على العصفور اللي on the box. فوق العلبة.', type: 'pic', opts: [SC('box', 'on'), SC('box', 'in'), SC('box', 'next')], ans: 0, right: 'on the box! فوق العلبة.', fix: 'on يعني فوق. دوس على العصفور اللي فوق العلبة.' }
+      ],
+      this: [
+        { id: 'this_q7', vis: { k: 'dist', e: '🎈', far: false }, prompt: 'this  or  that ?', say: 'البالونة دي قريبة منك.', type: 'word', opts: ['this', 'that'], ans: 'this', right: 'this! قريبة منك.', fix: 'القريبة بنقول عليها this.' },
+        { id: 'this_q8', vis: { k: 'dist', e: '🚗', far: true }, prompt: 'this  or  that ?', say: 'العربية دي بعيدة عنك.', type: 'word', opts: ['this', 'that'], ans: 'that', right: 'that! بعيدة عنك.', fix: 'البعيدة بنقول عليها that.' },
+        { id: 'this_q9', vis: TX('that'), prompt: 'Which one is  that ?', say: 'دوس على that. اللي بعيد.', type: 'pic', opts: [{ k: 'dist', e: '🚗', far: true }, { k: 'dist', e: '🚗', far: false }], ans: 0, right: 'that! اللي بعيد.', fix: 'that للبعيد. دوس على اللي بعيد.' }
+      ],
+      these: [
+        { id: 'these_q7', vis: { k: 'dist', e: '⚽', far: false, n: 3 }, prompt: 'these  or  those ?', say: 'الكور دي قريبة منك.', type: 'word', opts: ['these', 'those'], ans: 'these', right: 'these! قريبة وكمان كتير.', fix: 'قريبة وكتير، يبقى these.' },
+        { id: 'these_q8', vis: { k: 'dist', e: '⚽', far: true, n: 3 }, prompt: 'these  or  those ?', say: 'الكور دي بعيدة عنك.', type: 'word', opts: ['these', 'those'], ans: 'those', right: 'those! بعيدة وكتير.', fix: 'بعيدة وكتير، يبقى those.' },
+        { id: 'these_q9', vis: TX('those'), prompt: 'Which one is  those ?', say: 'دوس على those. بعيدة وكتير.', type: 'pic', opts: [{ k: 'dist', e: '⚽', far: true, n: 3 }, { k: 'dist', e: '⚽', far: false, n: 3 }], ans: 0, right: 'those! بعيدة وكتير.', fix: 'those للبعيد. دوس على اللي بعيد.' }
+      ],
+      noun: [
+        { id: 'noun_q7', vis: E('👩'), prompt: 'What kind of noun?', say: 'الست دي، woman. noun من نوع إيه؟', type: 'word', opts: ['person', 'animal', 'place', 'thing'], ans: 'person', right: 'person! إنسان.', fix: 'woman إنسان، يبقى person.' },
+        { id: 'noun_q8', vis: E('📚'), prompt: 'What kind of noun?', say: 'الكتب دي، books. noun من نوع إيه؟', type: 'word', opts: ['person', 'animal', 'place', 'thing'], ans: 'thing', right: 'thing! حاجة.', fix: 'books حاجة بنمسكها، يبقى thing.' },
+        { id: 'noun_q9', vis: TX('a place'), prompt: 'Which one is  a place ?', say: 'دوس على a place. فين المكان؟', type: 'pic', opts: [E('🏠'), E('🐶'), E('🍎')], ans: 0, right: 'a place! البيت مكان.', fix: 'place يعني مكان. دوس على البيت.' }
+      ],
+      pron: [
+        { id: 'pron_q7', vis: E('👦'), prompt: 'Which pronoun?', say: 'الولد ده، boy. نقول عليه إيه؟', type: 'word', opts: ['he', 'she', 'it'], ans: 'he', right: 'he! الولد بنقول عليه he.', fix: 'boy ولد، يبقى he.' },
+        { id: 'pron_q8', vis: E('🐱'), prompt: 'Which pronoun?', say: 'القطة دي، cat. نقول عليها إيه؟', type: 'word', opts: ['he', 'she', 'it'], ans: 'it', right: 'it! الحيوان بنقول عليه it.', fix: 'cat حيوان، يبقى it.' },
+        { id: 'pron_q9', vis: TX('they'), prompt: 'Which one is  they ?', say: 'دوس على they. ناس كتير.', type: 'pic', opts: [E('👦'), E('👫'), E('🐶')], ans: 1, right: 'they! ناس كتير.', fix: 'they لناس كتير. دوس على الاتنين.' }
+      ],
+      heshe: [
+        { id: 'heshe_q7', vis: E('👦'), prompt: 'he  or  she ?', say: 'الولد ده، boy.', type: 'word', opts: ['he', 'she'], ans: 'he', right: 'he! ولد.', fix: 'الولد بنقول عليه he.' },
+        { id: 'heshe_q8', vis: E('👩'), prompt: 'he  or  she ?', say: 'الست دي، woman.', type: 'word', opts: ['he', 'she'], ans: 'she', right: 'she! بنت.', fix: 'البنت بنقول عليها she.' },
+        { id: 'heshe_q9', vis: TX('he'), prompt: 'Which one is  he ?', say: 'دوس على he. فين الولد؟', type: 'pic', opts: [E('👧'), E('👦')], ans: 1, right: 'he! الولد.', fix: 'he للولد. دوس على الولد.' }
+      ],
+      it: [
+        { id: 'it_q7', vis: E('🚗'), prompt: 'Which word?', say: 'العربية دي، car.', type: 'word', opts: ['he', 'it'], ans: 'it', right: 'it! العربية حاجة.', fix: 'car حاجة، يبقى it.' },
+        { id: 'it_q8', vis: E('🍎'), prompt: 'It is an ___ .', say: 'التفاحة دي، apple.', type: 'word', opts: ['apple', 'car'], ans: 'apple', right: 'an apple! صح.', fix: 'apple تبدأ بحرف متحرك، يبقى an apple.' },
+        { id: 'it_q9', vis: TX('it'), prompt: 'Which one is  it ?', say: 'دوس على it. حاجة مش ولد ولا بنت.', type: 'pic', opts: [E('👦'), E('🐱')], ans: 1, right: 'it! القطة.', fix: 'it للحيوان والحاجات. دوس على القطة.' }
+      ],
+      they: [
+        { id: 'they_q7', vis: E('🧒'), prompt: 'Which pronoun?', say: 'لو بتتكلم عن نفسك، تقول إيه؟', type: 'word', opts: ['I', 'we', 'they'], ans: 'I', right: 'I! أنا.', fix: 'لما تتكلم عن نفسك، يبقى I.' },
+        { id: 'they_q8', vis: E('👪'), prompt: 'Which pronoun?', say: 'ناس تانية، مش معاك. نقول عليهم إيه؟', type: 'word', opts: ['we', 'they'], ans: 'they', right: 'they! ناس تانية.', fix: 'they لناس تانية. we لما تكون معاهم.' },
+        { id: 'they_q9', vis: TX('I'), prompt: 'Which one is  I ?', say: 'دوس على I. أنت.', type: 'pic', opts: [E('👫'), E('🧒')], ans: 1, right: 'I! أنت.', fix: 'I لواحد بيتكلم عن نفسه. دوس على الولد.' }
+      ],
+      verb: [
+        { id: 'verb_q7', vis: E('🍽️'), prompt: 'What is the verb?', say: 'الولد بياكل. الفعل إيه؟', type: 'word', opts: ['eat', 'sleep', 'run'], ans: 'eat', right: 'eat! بياكل.', fix: 'الأكل فعله eat.' },
+        { id: 'verb_q8', vis: E('📘'), prompt: 'What is the verb?', say: 'الولد بيقرأ. الفعل إيه؟', type: 'word', opts: ['read', 'swim', 'jump'], ans: 'read', right: 'read! بيقرأ.', fix: 'القراية فعلها read.' },
+        { id: 'verb_q9', vis: TX('sleep'), prompt: 'Which one is  sleep ?', say: 'دوس على sleep. اللي نايم.', type: 'pic', opts: [E('😴'), E('🏊'), E('🚶')], ans: 0, right: 'sleep! نايم.', fix: 'sleep يعني نايم. دوس على النايم.' }
+      ],
+      can: [
+        { id: 'can_q7', vis: E('🐟'), prompt: 'It ___ swim.', say: 'السمكة تعرف تعوم. can ولا can\'t؟', type: 'word', opts: ['can', "can't"], ans: 'can', right: 'can swim! السمكة تعوم.', fix: 'السمكة تعرف تعوم، يبقى can.' },
+        { id: 'can_q8', vis: E('🐘'), prompt: 'It ___ fly.', say: 'الفيل مبيعرفش يطير. can ولا can\'t؟', type: 'word', opts: ['can', "can't"], ans: "can't", right: "can't fly! الفيل مبيطيرش.", fix: "مبيعرفش يطير، يبقى can't." },
+        { id: 'can_q9', vis: TX("I can't swim"), prompt: "Which one is  I can't swim ?", say: "دوس على اللي عليه علامة ❌. اللي can't swim.", type: 'pic', opts: [E('🏊', { cross: true }), E('🏊'), E('🧑‍🎨')], ans: 0, right: "can't swim! مبيعرفش يعوم.", fix: "اللي عليه ❌ هو can't. دوس عليه." }
+      ],
+      tobe: [
+        { id: 'tobe_q7', vis: E('👦'), prompt: 'I ___ a boy.', say: 'أنا ولد. نستخدم إيه مع I؟', type: 'word', opts: ['am', 'is', 'are'], ans: 'am', right: 'I am! مع I بنقول am.', fix: 'مع I دايماً am.' },
+        { id: 'tobe_q8', vis: E('👩'), prompt: 'She ___ my sister.', say: 'دي أختي. نستخدم إيه مع she؟', type: 'word', opts: ['am', 'is', 'are'], ans: 'is', right: 'she is! مع she بنقول is.', fix: 'مع she بنقول is.' },
+        { id: 'tobe_q9', vis: TX('they are'), prompt: 'Which one is  they are ?', say: 'دوس على they are. ناس كتير.', type: 'pic', opts: [E('👦'), E('👫')], ans: 1, right: 'they are! ناس كتير.', fix: 'they للكتير. دوس على الاتنين.' }
+      ],
+      nbe: [
+        { id: 'nbe_q7', vis: E('🐱'), prompt: 'It ___ a cat.', say: 'دي قطة. عايزين نقول إنها قطة.', type: 'word', opts: ['is', 'is not'], ans: 'is', right: 'is! هي قطة فعلاً.', fix: 'هي قطة، يبقى is a cat.' },
+        { id: 'nbe_q8', vis: E('😢'), prompt: 'They ___ sad.', say: 'هم زعلانين.', type: 'word', opts: ['are', 'are not'], ans: 'are', right: 'are! زعلانين فعلاً.', fix: 'زعلانين، يبقى are sad.' },
+        { id: 'nbe_q9', vis: TX('not happy'), prompt: 'Which one is  not happy ?', say: 'دوس على اللي not happy. مش مبسوط.', type: 'pic', opts: [E('😄'), E('😢')], ans: 1, right: 'not happy! زعلان.', fix: 'اللي مش مبسوط هو not happy. دوس على الزعلان.' }
+      ],
+      adj: [
+        { id: 'adj_q7', vis: TX('big'), prompt: 'Which one is  big ?', say: 'دوس على big. اللي كبير.', type: 'pic', opts: [E('🐘'), E('🐦')], ans: 0, right: 'big! الفيل كبير.', fix: 'big يعني كبير. دوس على الكبير.' },
+        { id: 'adj_q8', vis: E('🐦'), prompt: 'big  or  small ?', say: 'العصفور ده صغير أوي.', type: 'word', opts: ['big', 'small'], ans: 'small', right: 'small! صغير.', fix: 'small يعني صغير.' },
+        { id: 'adj_q9', vis: TX('happy'), prompt: 'Which one is  happy ?', say: 'دوس على happy. اللي مبسوط.', type: 'pic', opts: [E('😢'), E('😄')], ans: 1, right: 'happy! مبسوط.', fix: 'happy يعني مبسوط. دوس على المبسوط.' }
+      ],
+      isit: [
+        { id: 'isit_q7', vis: E('🐘'), prompt: 'Is it an elephant?', say: 'شوف الصورة. ده فيل؟', type: 'word', opts: ['Yes, it is.', "No, it isn't."], ans: 'Yes, it is.', right: 'Yes, it is! فيل.', fix: 'ده فيل، يبقى Yes, it is.' },
+        { id: 'isit_q8', vis: E('🚗'), prompt: 'Is it a ball?', say: 'شوف الصورة. دي كورة؟', type: 'word', opts: ['Yes, it is.', "No, it isn't."], ans: "No, it isn't.", right: "No, it isn't! دي عربية.", fix: "دي عربية مش كورة، يبقى No, it isn't." },
+        { id: 'isit_q9', vis: TX('a cat'), prompt: 'Which one is  a cat ?', say: 'دوس على a cat. فين القطة؟', type: 'pic', opts: [E('🐶'), E('🐱'), E('🐟')], ans: 1, right: 'a cat! قطة.', fix: 'القطة هي cat. دوس على القطة.' }
+      ],
+      what: [
+        { id: 'what_q7', vis: E('🐟'), prompt: 'What is it?', say: 'ده إيه؟', type: 'word', opts: ['It is a fish.', 'It is a cat.'], ans: 'It is a fish.', right: 'It is a fish! سمكة.', fix: 'دي سمكة، يبقى It is a fish.' },
+        { id: 'what_q8', vis: E('🐘'), prompt: 'What is it?', say: 'ده إيه؟', type: 'word', opts: ['It is an elephant.', 'It is a car.'], ans: 'It is an elephant.', right: 'It is an elephant! فيل.', fix: 'ده فيل، يبقى It is an elephant.' },
+        { id: 'what_q9', vis: TX('an apple'), prompt: 'Which one is  an apple ?', say: 'دوس على an apple. فين التفاحة؟', type: 'pic', opts: [E('🍌'), E('🍎'), E('🚗')], ans: 1, right: 'an apple! تفاحة.', fix: 'التفاحة هي apple. دوس على التفاحة.' }
+      ],
+      have: [
+        { id: 'have_q7', vis: E('👧🪆'), prompt: 'She ___ a doll.', say: 'البنت معاها عروسة.', type: 'word', opts: ['have', 'has'], ans: 'has', right: 'has! مع she بنقول has.', fix: 'مع she بنقول has a doll.' },
+        { id: 'have_q8', vis: E('😊'), prompt: 'I ___ two eyes.', say: 'أنا عندي عينين.', type: 'word', opts: ['have', 'has'], ans: 'have', right: 'have! مع I بنقول have.', fix: 'مع I بنقول have.' },
+        { id: 'have_q9', vis: E('🐶'), prompt: 'It ___ a tail.', say: 'الكلب عنده ديل.', type: 'word', opts: ['have', 'has'], ans: 'has', right: 'has! مع it بنقول has.', fix: 'مع it بنقول has.' }
+      ],
+      hish: [
+        { id: 'hish_q7', vis: E('👦🧢', { pair: true }), prompt: 'This is ___ hat.', say: 'الطاقية دي بتاعة الولد.', type: 'word', opts: ['his', 'her'], ans: 'his', right: 'his! بتاعت الولد.', fix: 'الولد، يبقى his.' },
+        { id: 'hish_q8', vis: E('👧🧢', { pair: true }), prompt: 'This is ___ cap.', say: 'الكاب ده بتاع البنت.', type: 'word', opts: ['his', 'her'], ans: 'her', right: 'her! بتاع البنت.', fix: 'البنت، يبقى her.' },
+        { id: 'hish_q9', vis: TX('her'), prompt: 'Which one is  her ?', say: 'دوس على her. فين البنت؟', type: 'pic', opts: [E('👦'), E('👧')], ans: 1, right: 'her! البنت.', fix: 'her للبنت. دوس على البنت.' }
+      ],
+      pres: [
+        { id: 'pres_q7', vis: E('🏃'), prompt: 'He ___ .', say: 'هو بيجري كل يوم.', type: 'word', opts: ['run', 'runs'], ans: 'runs', right: 'runs! مع he بنزود s.', fix: 'مع he بنزود s، يبقى runs.' },
+        { id: 'pres_q8', vis: E('😴'), prompt: 'I ___ .', say: 'أنا بنام.', type: 'word', opts: ['sleep', 'sleeps'], ans: 'sleep', right: 'sleep! مع I من غير s.', fix: 'مع I من غير s، يبقى sleep.' },
+        { id: 'pres_q9', vis: E('🍽️'), prompt: 'She ___ .', say: 'هي بتاكل.', type: 'word', opts: ['eat', 'eats'], ans: 'eats', right: 'eats! مع she بنزود s.', fix: 'مع she بنزود s، يبقى eats.' }
+      ],
+      nsimp: [
+        { id: 'nsimp_q7', vis: E('🏊', { cross: true }), prompt: 'He ___ swim.', say: 'هو مبيعرفش يعوم.', type: 'word', opts: ["don't", "doesn't"], ans: "doesn't", right: "doesn't! مع he بنقول doesn't.", fix: "مع he بنقول doesn't swim." },
+        { id: 'nsimp_q8', vis: E('🏃', { cross: true }), prompt: 'I ___ run.', say: 'أنا مش بجري.', type: 'word', opts: ["don't", "doesn't"], ans: "don't", right: "don't! مع I بنقول don't.", fix: "مع I بنقول don't run." },
+        { id: 'nsimp_q9', vis: E('🍽️', { cross: true }), prompt: 'They ___ eat.', say: 'هم مش بياكلوا.', type: 'word', opts: ["don't", "doesn't"], ans: "don't", right: "don't! مع they بنقول don't.", fix: "مع they بنقول don't eat." }
+      ]
+    };
+    const byId = {};
+    LESSONS.forEach((l) => { byId[l.id] = l; });
+    Object.keys(EX).forEach((k) => {
+      const L = byId[k];
+      if (L) EX[k].forEach((q) => L.quiz.push(q));
+    });
+  })();
+
   // spoken quiz questions: English first, then Arabic
   function enQ(q) {
     const p = q.prompt.replace(/\s+/g, ' ').trim();
